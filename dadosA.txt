@@ -1,0 +1,32 @@
+[
+  {
+    "nome": "Notebook Dell Inspiron",
+    "preco": 3500,
+    "estoque": 12
+  },
+  {
+    "nome": "Mouse Gamer Logitech",
+    "preco": 150,
+    "estoque": 30
+  },
+  {
+    "nome": "Teclado Mecânico Redragon",
+    "preco": 280,
+    "estoque": 20
+  },
+  {
+    "nome": "Monitor LG 24 Polegadas",
+    "preco": 900,
+    "estoque": 8
+  },
+  {
+    "nome": "Headset HyperX",
+    "preco": 320,
+    "estoque": 15
+  },
+  {
+    "nome": "Webcam Full HD",
+    "preco": 220,
+    "estoque": 25
+  }
+]
